@@ -1,6 +1,12 @@
 # Bookshelf API
 This project was developed as the final submission for the "Belajar Back-End Pemula dengan JavaScript" course on Dicoding, earning a perfect 5/5 rating upon completion by successfully meeting all evaluation criteria and recommendations.
 
+## Tech Stack
+
+- Node.js
+- Express.js
+- NanoID
+
 ## Features
 
 - Add a new book
@@ -11,12 +17,6 @@ This project was developed as the final submission for the "Belajar Back-End Pem
 - Search books by name
 - Filter books by reading status
 - Filter books by finished status
-
-## Tech Stack
-
-- Node.js
-- Express.js
-- NanoID
 
 ## Project Structure
 
